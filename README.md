@@ -1,9 +1,9 @@
 # 🛡️ SecOps Engineering & Detection Lab
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Telemetry%20%26%20Auditing-orange?logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Debian-FCC624?logo=linux&logoColor=black)
-![Framework](https://img.shields.io/badge/Compliance-NIST%20CSF%20%7C%20CIS-success)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-Telemetry%20%26%20Auditing-orange?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Debian-FCC624?logo=linux&logoColor=black)](https://ubuntu.com/)
+[![Framework](https://img.shields.io/badge/Compliance-NIST%20CSF%20%7C%20CIS-success)](https://www.nist.gov/cyberframework)
 
 An enterprise-simulated security operations, detection engineering, and infrastructure hardening environment. This repository houses custom **Python automation scripts**, **SQL telemetry queries**, and **IAM governance configurations** designed to ingest logs, detect anomalous behavior, and enforce least-privilege access across a multi-node Linux and network infrastructure.
 
